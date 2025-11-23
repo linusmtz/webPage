@@ -1,4 +1,4 @@
-const BASE_URL = "http://143.47.110.219:8080/api/sensors";
+const BASE_URL = "http://150.136.81.124:8080/api/sensors";
 const GREENHOUSE_ID = "691b6b683711f95800de6f1a";
 
 export async function getLatestData() {

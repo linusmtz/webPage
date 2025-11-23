@@ -1,4 +1,4 @@
-const BASE_URL = "http://143.47.110.219:8080/api/servo";
+const BASE_URL = "http://150.136.81.124:8080/api/servo";
 
 export async function moveServo(greenhouseId, command) {
   try {

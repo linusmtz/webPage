@@ -1,4 +1,4 @@
-const BASE_URL = "http://143.47.110.219:8080/api/irrigation";
+const BASE_URL = "http://150.136.81.124:8080/api/irrigation";
 
 export async function startIrrigation(greenhouseId, duration) {
   try {
